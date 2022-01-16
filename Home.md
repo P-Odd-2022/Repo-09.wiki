@@ -42,11 +42,19 @@
 |||USB type A-type B cable|
 |||Connecting wires|
 |||Double sided tape|
+|4|Gesture controlled Interactive light|Arduino UNO||This is an interactive art project made using Arduino Uno board and IR array sensor,the colour of the lights can be changed by simple gestures recognised by sensors|https://create.arduino.cc/projecthub/rswm/gesture-controlled-interactive-table-light-3f8bd7?ref=tag&ref_id=interactive&offset=0|
+|||SmartElex RLS-08 Analog & Digital Line Sensor Array|
+|||Jumper wires|
+|||LED Strip Neo Pixel Digital RGB|
+
+
 ## More information about projects.
 
 ## Air hockey
    
 ![](https://media.istockphoto.com/photos/dramatic-lit-air-hockey-table-with-puck-and-paddles-picture-id490693667?k=20&m=490693667&s=612x612&w=0&h=aNAOkSjWL0xn71XFFH2joDXUdPL6yQC9s_onbOthGHY=)
+
+### Robotic Arm
 
 
 
