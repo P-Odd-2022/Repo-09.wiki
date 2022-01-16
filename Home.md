@@ -19,13 +19,13 @@
 
 |Sl.no|Project Name|Electrical Components|Mechanical Components|Mechanism/working principle|Links|
 |-----|------------|---------------------|---------------------|---------------------------|-----|
-|1.   |Air hockey| Arduino Uno|   |Levitating the puck by making it float on a thin layer of air makes the puck move faster and smoother| https://www.instructables.com/DIY-Low-Cost-Air-Hockey-Table/|                                                             
- |      |            |push button x 2|                                                 
- |      |             |LCD Display|                                            
- |       |            |LED strip(RGB)|
-  |       |           |Jump Wire|
-  |         |         |12v Adaptor|
-|2.|Gesture controlled robot arm |Arduino UNO| |A robotic arm is a type of mechanical arm, usually programmable, with similar functions to a human arm; the arm may be the sum total of the mechanism or may be part of a more complex robot. The links of such a manipulator are connected by joints allowing either rotational motion (such as in an articulated robot) or translational (linear) displacement|(https://create.arduino.cc/projecthub/eben-kouao/diy-arduino-robot-arm-controlled-by-hand-gestures-6525e7)|
+|1|Air hockey| Arduino Uno|   |Levitating the puck by making it float on a thin layer of air makes the puck move faster and smoother| https://www.instructables.com/DIY-Low-Cost-Air-Hockey-Table/|                                                             
+|||push button x 2|                                                 
+|||LCD Display|                                            
+|||LED strip(RGB)|
+|||Jump Wire|
+|||12v Adaptor|
+|2|Gesture controlled robot arm |Arduino UNO|3-D printer |A robotic arm is a type of mechanical arm, usually programmable, with similar functions to a human arm; the arm may be the sum total of the mechanism or may be part of a more complex robot. The links of such a manipulator are connected by joints allowing either rotational motion (such as in an articulated robot) or translational (linear) displacement|(https://create.arduino.cc/projecthub/eben-kouao/diy-arduino-robot-arm-controlled-by-hand-gestures-6525e7)|
 |||Customised PCB|
 |||Servo motor|
 |||5V Battery pack|
@@ -37,3 +37,8 @@
 |||Nema-17 stepper motor|
 |||Stepper motor driver board|
 |||PCA9685 8-Channel 8W 12V FET Driver Proportional Valve Controller with I2C Interface|
+|3|Controlling computer with hand gestures|Arduino UNO||Two Ultrasonic Sensors with Arduino, place our hand in front of the Ultrasonic Sensor and calculate the distance between the hand and the sensor|https://circuitdigest.com/microcontroller-projects/control-your-computer-with-hand-gestures|
+|||Ultrasonic sensor|
+|||USB type A-type B cable|
+|||Connecting wires|
+|||Double sided tape|
