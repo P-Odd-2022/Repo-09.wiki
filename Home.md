@@ -25,4 +25,15 @@
  |       |            |LED strip(RGB)|
   |       |           |Jump Wire|
   |         |         |12v Adaptor|
-|2.|Gesture controlled robot arm |Arduino UNO|
+|2.|Gesture controlled robot arm |Arduino UNO| |A robotic arm is a type of mechanical arm, usually programmable, with similar functions to a human arm; the arm may be the sum total of the mechanism or may be part of a more complex robot. The links of such a manipulator are connected by joints allowing either rotational motion (such as in an articulated robot) or translational (linear) displacement|(https://create.arduino.cc/projecthub/eben-kouao/diy-arduino-robot-arm-controlled-by-hand-gestures-6525e7)|
+|||Customised PCB|
+|||Servo motor|
+|||5V Battery pack|
+|||HC-05 Bluetooth module|
+|||Breadboard(generic)|
+|||Flex sensor|
+|||Arudino nano R3|
+|||IMU|
+|||Nema-17 stepper motor|
+|||Stepper motor driver board|
+|||PCA9685 8-Channel 8W 12V FET Driver Proportional Valve Controller with I2C Interface|
