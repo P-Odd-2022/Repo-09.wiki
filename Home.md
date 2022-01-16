@@ -48,13 +48,29 @@
 |||LED Strip Neo Pixel Digital RGB|
 
 
-## More information about projects.
+## More information about projects:
 
-## Air hockey
+# Air Hockey
    
 ![](https://media.istockphoto.com/photos/dramatic-lit-air-hockey-table-with-puck-and-paddles-picture-id490693667?k=20&m=490693667&s=612x612&w=0&h=aNAOkSjWL0xn71XFFH2joDXUdPL6yQC9s_onbOthGHY=)
 
-### Robotic Arm
+# Robotic Arm
+
+
+![](https://hackster.imgix.net/uploads/attachments/1243189/robot-arm-captcha-1024x576.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+# Controlling Computer with hand gestures
+
+![](https://circuitdigest.com/sites/default/files/projectimage_mic/Control-your-Computer-with-Hand-Gestures-using-Arduino.jpg)
+
+# Interactive Light 
+
+![](https://hackster.imgix.net/uploads/attachments/1243431/ezgif_com-gif-maker_(7)_d8TfdZujip.gif?auto=compress&gifq=35&w=900&h=675&fit=min&fm=jpg)
+
+
+
+
+
 
 
 
