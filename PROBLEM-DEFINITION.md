@@ -7,7 +7,7 @@
 |sl.no|Questions|Answers|Objective/Function/Constraint|
 |-----|---------|-------|-----------------------------|
 |1.|What is the purpose of this system?|To replicate the actions of the human hand |Objective|
-|2.|Which form of interaction is expected between the user and the system?|Semi-automatic|Function|
+|2.|Which form of interaction is expected between the user and the system?|Semi-automatic|Objective|
 |3.|What should be the maximum weight of the system?| 15kg|Constraint|
 |4.|Should the model be mechatronic?|Yes|Constraint|
 |5.|What should be the size/dimension of the system||Constraint|
