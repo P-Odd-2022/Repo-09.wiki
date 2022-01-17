@@ -17,8 +17,11 @@
 |9.|What is the budget assigned for this project|under 6000|Constraint|
 |10.|What should be the main function of the model?|Easing human work|Function|
 |11.|Should the model be child safe|Yes|Objective|
-
-### Objectives
+|12.|Other features|Wireless video monitoring,QR identification,WiFi image upload|Function|
+ 
+## 2.Identifying client's objectives 
+|Table 2 - List of objectives|
+|----------------------------|
 
 |Sl.No|Objectives|
 |-----|----------|
@@ -27,6 +30,7 @@
 |3.|Model should be portable|
 |4.|Model should be child safe|
 
-### Constraints
+Problem Definition version 1.1:-
+_Design a system which should be able to replicate the actions of the user,semi-automatic,child safe and portable._
 
 
