@@ -11,14 +11,14 @@
 |3.|What should be the maximum weight of the system?| 15kg|Constraint|
 |4.|Should the model be mechatronic?|Yes|Constraint|
 |5.|What should be the size/dimension of the system|10inch x 10inch x 15inch|Constraint|
-|6.|What is the range of operation expected between user and system|4 to 5 metres|Constraint|
-|7.|Any extra features to be included?|Temperature checking,Delivery of the ordered food to the customers table|Function|
+|6.|What is the range of operation expected between user and system|4 to 5 meters |Constraint|
+|7.|Any extra features to be included?|Temperature checking, Delivery of the ordered food to the customer's table|Function|
 |8.|Should the machine be fixed or portable|Portable|Objective|
 |9.|What is the budget assigned for this project|under 6000|Constraint|
-|10.|What should be the main function of the model?|Easing human work|Objective|
+|10.|What should be the main function of the model?| Easing human work|Objective|
 |11.|Should the model be child safe|Yes|Objective|
 |12.|Other features|Wireless video monitoring,QR identification,WiFi image upload|Function|
-|13.|what should be deadline for the project?|3 months|Constraints|
+|13.|what should be the deadline for the project?|3 months|Constraints|
 
 
  
@@ -65,9 +65,10 @@ _Design a system which should be able to replicate the actions of the user,semi-
 
 |sl.no|Functions|
 |-----|---------|
-|1.|To replicate the actions of human hand|
-|2.|Temperature checking,Delivery of the ordered food to the table |
-|3.|Wireless video monitoring,QR identification,WiFi image upload|
+|1.| To replicate the actions of human hand|
+|2.|Temperature checking|
+|3.|Delivery of the ordered food to the table |
+|4.|Wireless video monitoring, QR identification, WiFi image upload|
 
 ### Problem definition version 1.3:-
 _Design a system which should be able to replicate the actions of the user,semi-automatic,child safe and portable.The maximum weight of the model should be 15kg,it should be mechatronic,it's range of operation should be within 4-5 metres,model should be completed in 3 months,dimensions of the model should be 10inch x 10inch x 15inch      ,and it's budget should be under 6000rs.Model should ease the human work,it should be able to check the temperature,deliver ordered food to the table,model should perform Wireless video monitoring,QR identification,WiFi image upload._
