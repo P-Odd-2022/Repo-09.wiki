@@ -33,8 +33,9 @@
 |3.|Model should be portable|
 |4.|Model should be child safe|
 
-Problem Definition version 1.1:-
+### Problem Definition version 1.1:-
 _Design a system which should be able to replicate the actions of the user,semi-automatic,child safe and portable._
+
 
 
 ## 2.1 Identifying client's constraints
@@ -51,6 +52,6 @@ _Design a system which should be able to replicate the actions of the user,semi-
 |5.|Size/dimension of the model should be   |
 |6.|project should be finished in 3 months|
 
-Problem definition version 1.2:-
+### Problem definition version 1.2:-
 _Design a system which should be able to replicate the actions of the user,semi-automatic,child safe and portable.The maximum weight of the model should be 15kg,it should be mechatronic,it's range of operation should be within 4-5 metres,model should be completed in 3 months,dimensions of the model should be         ,and it's budget should be under 6000rs._
 
