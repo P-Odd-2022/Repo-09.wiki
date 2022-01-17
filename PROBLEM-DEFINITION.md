@@ -6,7 +6,7 @@
 
 |sl.no|Questions|Answers|Objective/Function/Constraint|
 |-----|---------|-------|-----------------------------|
-|1.|What is the purpose of this system?|To replicate the actions of the human hand |Objective|
+|1.|What is the purpose of this system?|To replicate the actions of the human hand |Objective and function|
 |2.|Which form of interaction is expected between the user and the system?|Semi-automatic|Objective|
 |3.|What should be the maximum weight of the system?| 15kg|Constraint|
 |4.|Should the model be mechatronic?|Yes|Constraint|
@@ -15,7 +15,7 @@
 |7.|Any extra features to be included?|Temperature checking,Delivery of the ordered food to the customers table|Function|
 |8.|Should the machine be fixed or portable|Portable|Objective|
 |9.|What is the budget assigned for this project|under 6000|Constraint|
-|10.|What should be the main function of the model?|Easing human work|Function|
+|10.|What should be the main function of the model?|Easing human work|Objective|
 |11.|Should the model be child safe|Yes|Objective|
 |12.|Other features|Wireless video monitoring,QR identification,WiFi image upload|Function|
 |13.|what should be deadline for the project?|3 months|Constraints|
@@ -32,6 +32,7 @@
 |2.|Model should be semi-automatic|
 |3.|Model should be portable|
 |4.|Model should be child safe|
+|5.|Model should ease human work|
 
 ### Problem Definition version 1.1:-
 _Design a system which should be able to replicate the actions of the user,semi-automatic,child safe and portable._
@@ -64,8 +65,8 @@ _Design a system which should be able to replicate the actions of the user,semi-
 
 |sl.no|Functions|
 |-----|---------|
-|1.|Temperature checking,Delivery of the ordered food to the table|
-|2.|Easing of human work|
+|1.|To replicate the actions of human hand|
+|2.|Temperature checking,Delivery of the ordered food to the table |
 |3.|Wireless video monitoring,QR identification,WiFi image upload|
 
 ### Problem definition version 1.3:-
