@@ -26,3 +26,7 @@
 |2.|Model should be semi-automatic|
 |3.|Model should be portable|
 |4.|Model should be child safe|
+
+### Constraints
+
+
