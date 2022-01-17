@@ -17,3 +17,11 @@
 |9.|What is the budget assigned for this project|under 6000|Constraint|
 |10.|What should be the main function of the model?|Easing human work|Function|
 |11.|Should the model be child safe|Yes|Objective|
+
+### Objectives
+
+|Sl.No|Objectives|
+|1.|Model should be able to replicate the actions of the user|
+|2.|Model should be semi-automatic|
+|3.|Model should be portable|
+|4.|Model should be child safe|
