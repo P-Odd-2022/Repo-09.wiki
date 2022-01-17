@@ -48,7 +48,7 @@
 |||LED Strip Neo Pixel Digital RGB|
 
 
-## More information about projects:
+## Pictorial View of Interactive System:
 
 # Air Hockey
    
