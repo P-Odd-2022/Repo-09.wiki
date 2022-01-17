@@ -18,7 +18,7 @@
 |10.|What should be the main function of the model?| Easing human work|Objective|
 |11.|Should the model be child safe|Yes|Objective|
 |12.|Other features|Wireless video monitoring,QR identification,WiFi image upload|Function|
-|13.|what should be the deadline for the project?|3 months|Constraints|
+|13.|what should be the deadline for the project?|3 months|Constraint|
 
 
  
