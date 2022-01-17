@@ -55,3 +55,19 @@ _Design a system which should be able to replicate the actions of the user,semi-
 ### Problem definition version 1.2:-
 _Design a system which should be able to replicate the actions of the user,semi-automatic,child safe and portable.The maximum weight of the model should be 15kg,it should be mechatronic,it's range of operation should be within 4-5 metres,model should be completed in 3 months,dimensions of the model should be         ,and it's budget should be under 6000rs._
 
+
+
+## Identifying client's functions 
+|Table 3 - List of functions|
+|---------------------------|
+
+
+|sl.no|Functions|
+|-----|---------|
+|1.|Temperature checking,Delivery of the ordered food to the table|
+|2.|Easing of human work|
+|3.|Wireless video monitoring,QR identification,WiFi image upload|
+
+### Problem definition version 1.3:-
+_Design a system which should be able to replicate the actions of the user,semi-automatic,child safe and portable.The maximum weight of the model should be 15kg,it should be mechatronic,it's range of operation should be within 4-5 metres,model should be completed in 3 months,dimensions of the model should be         ,and it's budget should be under 6000rs.Model should ease the human work,it should be able to check the temperature,deliver ordered food to the table,model should perform Wireless video monitoring,QR identification,WiFi image upload. _
+
