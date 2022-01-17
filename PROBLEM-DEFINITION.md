@@ -16,4 +16,4 @@
 |8.|Should the machine be fixed or portable|Portable|Objective|
 |9.|What is the budget assigned for this project|under 6000|Constraint|
 |10.|What should be the main function of the model?|Easing human work|Function|
-|11.|Should the model be child safe|Yes||Objective|
+|11.|Should the model be child safe|Yes|Objective|
