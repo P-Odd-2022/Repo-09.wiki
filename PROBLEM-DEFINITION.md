@@ -18,9 +18,12 @@
 |10.|What should be the main function of the model?|Easing human work|Function|
 |11.|Should the model be child safe|Yes|Objective|
 |12.|Other features|Wireless video monitoring,QR identification,WiFi image upload|Function|
+|13.|what should be deadline for the project?|3 months|Constraints|
+
+
  
 ## 2.Identifying client's objectives 
-|Table 2 - List of objectives|
+|Table 2 -List of objectives|
 |----------------------------|
 
 |Sl.No|Objectives|
@@ -33,4 +36,21 @@
 Problem Definition version 1.1:-
 _Design a system which should be able to replicate the actions of the user,semi-automatic,child safe and portable._
 
+
+## 2.1 Identifying client's constraints
+|Table 3 - List of constraints|
+|-----------------------------|
+
+
+|sl.no|Constraints|
+|-----|-----------|
+|1.|The maximum weight of the model should be 15 kg|
+|2.| The model should be mechatronic|
+|3.|Range of operation of between user and model should be within 4-5 metres|
+|4.|Budget should be under 6000rs|
+|5.|Size/dimension of the model should be   |
+|6.|project should be finished in 3 months|
+
+Problem definition version 1.2:-
+_Design a system which should be able to replicate the actions of the user,semi-automatic,child safe and portable.The maximum weight of the model should be 15kg,it should be mechatronic,it's range of operation should be within 4-5 metres,model should be completed in 3 months,dimensions of the model should be         ,and it's budget should be under 6000rs._
 
