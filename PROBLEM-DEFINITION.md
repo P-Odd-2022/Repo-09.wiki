@@ -21,6 +21,7 @@
 ### Objectives
 
 |Sl.No|Objectives|
+|-----|----------|
 |1.|Model should be able to replicate the actions of the user|
 |2.|Model should be semi-automatic|
 |3.|Model should be portable|
