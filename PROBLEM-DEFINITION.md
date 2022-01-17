@@ -10,4 +10,9 @@
 |2.|Which form of interaction is expected between the user and the system?|Semi-automatic|Function|
 |3.|What should be the maximum weight of the system?| 15kg|Constraint|
 |4.|Should the model be mechatronic?|Yes|Constraint|
-|5.|
+|5.|What should be the size/dimension of the system||Constraint|
+|6.|What is the range of operation expected between user and system|4 to 5 metres|Constraint|
+|7.|Any extra features to be included?|Temperature checking,Delivery of the ordered food to the customers table|Function|
+|8.|Should the machine be fixed or portable|Portable|Objective|
+|9.|What is the budget assigned for this project|under 6000|Constraint|
+|10.|
