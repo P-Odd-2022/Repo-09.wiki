@@ -12,3 +12,7 @@
 |||Process|
 |||Display|
 |5|Stopping machine|Turn off|
+
+
+
+![](https://github.com/P-Odd-2022/Repo-09/blob/main/Screenshot%20(7).png)
