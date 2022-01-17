@@ -10,7 +10,7 @@
 |2.|Which form of interaction is expected between the user and the system?|Semi-automatic|Objective|
 |3.|What should be the maximum weight of the system?| 15kg|Constraint|
 |4.|Should the model be mechatronic?|Yes|Constraint|
-|5.|What should be the size/dimension of the system||Constraint|
+|5.|What should be the size/dimension of the system|10inch*10inch*15inch|Constraint|
 |6.|What is the range of operation expected between user and system|4 to 5 metres|Constraint|
 |7.|Any extra features to be included?|Temperature checking,Delivery of the ordered food to the customers table|Function|
 |8.|Should the machine be fixed or portable|Portable|Objective|
@@ -69,5 +69,5 @@ _Design a system which should be able to replicate the actions of the user,semi-
 |3.|Wireless video monitoring,QR identification,WiFi image upload|
 
 ### Problem definition version 1.3:-
-_Design a system which should be able to replicate the actions of the user,semi-automatic,child safe and portable.The maximum weight of the model should be 15kg,it should be mechatronic,it's range of operation should be within 4-5 metres,model should be completed in 3 months,dimensions of the model should be         ,and it's budget should be under 6000rs.Model should ease the human work,it should be able to check the temperature,deliver ordered food to the table,model should perform Wireless video monitoring,QR identification,WiFi image upload. _
+_Design a system which should be able to replicate the actions of the user,semi-automatic,child safe and portable.The maximum weight of the model should be 15kg,it should be mechatronic,it's range of operation should be within 4-5 metres,model should be completed in 3 months,dimensions of the model should be         ,and it's budget should be under 6000rs.Model should ease the human work,it should be able to check the temperature,deliver ordered food to the table,model should perform Wireless video monitoring,QR identification,WiFi image upload._
 
