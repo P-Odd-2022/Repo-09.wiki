@@ -1,14 +1,15 @@
 ## SPRINT 1
+![](https://github.com/P-Odd-2022/Repo-09/blob/main/sprint%201.jpeg)
 
 ## SPRINT 2
 
-
+![](https://github.com/P-Odd-2022/Repo-09/blob/main/WhatsApp%20Image%202022-04-07%20at%2011.07.38.jpeg)
 
 
 
 ## SPRINT 3
-![MODEL ](https://user-images.githubusercontent.com/97141874/161316632-7cc434cd-8d43-4071-a26d-55b00b1d16ed.png)
 
+![](https://github.com/P-Odd-2022/Repo-09/blob/main/sprint%203.jpeg)
 
 
  
